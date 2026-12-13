@@ -28,7 +28,7 @@ AI & ML Engineer and graduate student. I focus on deep learning, autonomous syst
 
 ## 🧪 What I've Worked On
 
-*   **US-Based Cybersecurity Platform (AI & Automation Engineer):** Developed agentic workflows, built REST APIs and document ingestion pipelines, built concurrent asynchronous services, deployed serverless webhooks on AWS, and maintained Pulumi-based Infrastructure as Code.
+*   **CyberDefenders, Inc. (AI & Automation Engineer, Sep 2025 to Feb 2026):** Contributed to production AI systems for a cybersecurity training platform, including agentic workflows and REST APIs; worked on concurrent asynchronous services; deployed a serverless webhook; and maintained an infrastructure-as-code orchestrator.
 *   **Academic Reports:** Authored a literature survey report on Explainable AI (XAI) in Autonomous Driving, evaluating the shift towards multimodal, embodied AI frameworks.
 
 ---
